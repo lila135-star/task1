@@ -1,0 +1,36 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+.container {
+    padding: 0 5vw;
+}
+
+
+.product-card {
+    cursor: pointer;
+    text-align: left;
+}
+
+.product-img-container {
+    overflow: hidden; 
+    margin-bottom: 10px;
+}
+
+.product-img {
+    width: 100%;
+    display: block;
+    transition: transform 0.4s ease-in-out; 
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.1);
+}
+
+h1, h2 {
+    font-family: 'Prata', serif;
+}
